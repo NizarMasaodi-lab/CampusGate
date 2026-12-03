@@ -1,0 +1,8 @@
+plugins { id 'com.android.application'; id 'com.chaquo.python' }
+android {
+  namespace 'com.campusgate.app'; compileSdk 34
+  defaultConfig { applicationId "com.campusgate.app"; minSdk 24; targetSdk 34; versionCode 1; versionName "1.0" }
+  buildTypes { release { minifyEnabled false } }
+}
+chaquopy { defaultConfig { pip { install "flask"; install "opencv-python-headless"; install "numpy"; install "pillow" } } }
+dependencies { implementation 'androidx.appcompat:appcompat:1.6.1' }
