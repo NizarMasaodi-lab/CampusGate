@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "android-app/app/src/main/python/web_app.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "android-app/app/src/main/python/web_app.py"
+    }
+  ]
+}
