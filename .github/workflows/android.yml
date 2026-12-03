@@ -8,6 +8,8 @@ jobs:
     - uses: actions/setup-java@v4
       with: {java-version: '17', distribution: 'temurin'}
     - uses: gradle/actions/setup-gradle@v3
+      with:
+        gradle-version: '8.7'
     - run: cd android-app && gradle assembleDebug --stacktrace
     - uses: actions/upload-artifact@v4
       with: {name: CampusGate-Android-AsIs, path: android-app/app/build/outputs/apk/debug/app-debug.apk}
