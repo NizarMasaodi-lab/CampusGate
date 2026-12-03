@@ -1,0 +1,7 @@
+android-app/build
+android-app/.gradle
+android-app/.idea
+*.apk
+*.aab
+__pycache__
+*.pyc
