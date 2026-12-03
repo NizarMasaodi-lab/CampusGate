@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+photos_moo/
+*.db
+*.pkl
+dist/
+build/
+static/photos/
+photos_moo/
+*.jpg
+*.jpeg
+*.png
+students_db.pkl
+campus_gate.db
